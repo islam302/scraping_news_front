@@ -35,7 +35,7 @@ function ReportCard({ result, index }) {
         <div className="flex items-center justify-between">
           <div className="flex items-center gap-2">
             <span className="text-[11px] text-on-accent bg-accent-green/80 px-1.5 py-0.5 rounded font-medium">{siteName(result.Site)}</span>
-            <span className="text-xs text-text-muted">{result.Date}</span>
+            <span dir="auto" className="text-xs text-text-muted">{result.Date}</span>
           </div>
           {link && (
             <a href={link} target="_blank" rel="noopener noreferrer" className="text-text-muted hover:text-accent-blue transition-colors duration-200">
@@ -73,7 +73,7 @@ function ReportListItem({ result, index }) {
         <p className="text-xs text-text-secondary truncate">{result.Paragraph}</p>
         <div className="flex items-center gap-2 mt-1">
           <span className="text-[11px] text-on-accent bg-accent-green/80 px-1.5 py-0.5 rounded font-medium">{siteName(result.Site)}</span>
-          <span className="text-xs text-text-muted">{result.Date}</span>
+          <span dir="auto" className="text-xs text-text-muted">{result.Date}</span>
         </div>
       </div>
       {link && (

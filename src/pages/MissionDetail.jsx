@@ -295,7 +295,7 @@ export default function MissionDetail() {
                           <span className="text-[11px] text-on-accent bg-accent-green/80 px-1.5 py-0.5 rounded font-medium">
                             {typeof r.Site === 'string' ? r.Site.replace(/\s*\(Google\)/gi, '') : ''}
                           </span>
-                          {r.Date && <span className="text-xs text-text-muted">{r.Date}</span>}
+                          {r.Date && <span dir="auto" className="text-xs text-text-muted">{r.Date}</span>}
                         </div>
                       </div>
                       {link && (
