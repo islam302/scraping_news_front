@@ -127,6 +127,8 @@ export default function MissionDetail() {
     ? mission.site_stats.categories_added
     : [];
 
+  const unjudged = Number(mission?.site_stats?.ai_unjudged) || 0;
+
   return (
     <div className="flex-1 flex flex-col min-h-0">
       <div className="hidden lg:block sticky top-0 z-20">
@@ -226,6 +228,15 @@ export default function MissionDetail() {
               {mission.status === 'failed' && (
                 <div className="mt-4 bg-accent-red/10 border border-accent-red/30 rounded-lg p-3 text-sm text-accent-red">
                   {t('scrapingFailedMsg')}
+                  {mission.error && (
+                    <p className="mt-1 text-xs opacity-80 break-words" dir="auto">{mission.error}</p>
+                  )}
+                </div>
+              )}
+
+              {mission.status === 'completed' && unjudged > 0 && (
+                <div role="alert" className="mt-4 bg-accent-red/10 border border-accent-red/30 rounded-lg p-3 text-sm text-accent-red">
+                  {t('aiUnjudgedMsg')} ({unjudged})
                 </div>
               )}
 

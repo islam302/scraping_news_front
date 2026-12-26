@@ -94,6 +94,7 @@ export const translations = {
     autoAddedCategoriesHint: 'Added by the tool from its understanding of the search, so related coverage filed under other sections is not missed.',
     moreResults: 'more results',
     failedToLoad: 'Failed to load mission details.',
+    aiUnjudgedMsg: 'Results are incomplete: the AI filter could not judge some articles, so they were left out.',
 
     // Sites
     sitesTitle: 'Sites',
@@ -304,6 +305,7 @@ export const translations = {
     autoAddedCategoriesHint: 'أضافتها الأداة بناءً على فهمها لموضوع البحث، حتى لا تفوتها أخبار الحدث المنشورة في أقسام أخرى.',
     moreResults: 'نتائج إضافية',
     failedToLoad: 'فشل تحميل تفاصيل المهمة.',
+    aiUnjudgedMsg: 'النتائج غير مكتملة: لم يتمكن فلتر الذكاء الاصطناعي من الحكم على بعض الأخبار فتم استبعادها.',
 
     // Sites
     sitesTitle: 'المواقع',
